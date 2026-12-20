@@ -1,0 +1,8 @@
+references/local-paths.md
+.installed
+__pycache__/
+node_modules/
+*.nes
+*.fm2
+*.zip
+*.apk

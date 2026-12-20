@@ -1,0 +1,4 @@
+interface:
+  display_name: "FC 高清重制"
+  short_description: "和你边聊边做，一步一步把 FC 老游戏做成高清版"
+  default_prompt: "使用 $fc-hd-remake，和我一步一步做一款 FC 游戏的高清重制。先检查 ROM，再告诉我第一步怎么做。"
